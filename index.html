@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mes sites — Lugiaubis</title>
+    <meta name="description" content="Portail des sites et pages web publiés sur le compte GitHub Lugiaubis.">
+
+    <style>
+        /* ==================================================
+           BASE
+        ================================================== */
+
+        :root {
+            --fond: #111827;
+            --carte: #1f2937;
+            --carte-survol: #273449;
+            --bordure: #374151;
+            --bordure-vive: #3b82f6;
+            --texte: #f9fafb;
+            --texte-doux: #9ca3af;
+            --accent: #93c5fd;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 3rem 1.25rem 4rem;
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--fond);
+            color: var(--texte);
+            line-height: 1.6;
+        }
+
+        /* ==================================================
+           EN-TÊTE
+        ================================================== */
+
+        header {
+            max-width: 60rem;
+            margin: 0 auto 3rem;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0 0 .5rem;
+            font-size: clamp(1.9rem, 5vw, 2.8rem);
+        }
+
+        header p {
+            margin: 0;
+            color: var(--texte-doux);
+        }
+
+        /* ==================================================
+           GRILLE DE CARTES
+        ================================================== */
+
+        main {
+            max-width: 60rem;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+            gap: 1.25rem;
+        }
+
+        .carte {
+            display: flex;
+            flex-direction: column;
+            padding: 1.5rem;
+            background: var(--carte);
+            border: 1px solid var(--bordure);
+            border-radius: .9rem;
+            color: inherit;
+            text-decoration: none;
+            transition: transform .15s ease, border-color .15s ease, background .15s ease;
+        }
+
+        .carte:hover,
+        .carte:focus-visible {
+            background: var(--carte-survol);
+            border-color: var(--bordure-vive);
+            transform: translateY(-4px);
+            outline: none;
+        }
+
+        .icone {
+            font-size: 2.2rem;
+            line-height: 1;
+            margin-bottom: .75rem;
+        }
+
+        .carte h2 {
+            margin: 0 0 .4rem;
+            font-size: 1.25rem;
+        }
+
+        .carte .resume {
+            margin: 0 0 1rem;
+            color: var(--texte-doux);
+            font-size: .95rem;
+            flex-grow: 1;
+        }
+
+        .etiquette {
+            display: inline-block;
+            align-self: flex-start;
+            margin-bottom: .75rem;
+            padding: .15rem .6rem;
+            border-radius: 999px;
+            background: #1e3a8a;
+            color: var(--accent);
+            font-size: .75rem;
+            letter-spacing: .02em;
+        }
+
+        .adresse {
+            margin: 0;
+            color: var(--accent);
+            font-size: .85rem;
+            word-break: break-all;
+        }
+
+        /* ==================================================
+           PIED DE PAGE
+        ================================================== */
+
+        footer {
+            max-width: 60rem;
+            margin: 3rem auto 0;
+            text-align: center;
+            color: var(--texte-doux);
+            font-size: .9rem;
+        }
+
+        footer a {
+            color: var(--accent);
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+    <header>
+        <h1>Mes sites</h1>
+        <p>Tout ce qui est publié sur mon compte GitHub, au même endroit.</p>
+    </header>
+
+
+    <main>
+
+        <!-- ==================================================
+             1. TABLE BASSE — site multi-pages, on pointe l'index
+        ================================================== -->
+
+        <a class="carte" href="https://lugiaubis.github.io/Table-basse/">
+            <span class="icone">🪑</span>
+            <span class="etiquette">Site · 6 pages</span>
+            <h2>Table basse</h2>
+            <p class="resume">
+                Site sur les tables basses : histoire, matériaux et différents
+                types, page après page. Trois easter eggs y sont cachés.
+            </p>
+            <p class="adresse">lugiaubis.github.io/Table-basse</p>
+        </a>
+
+
+        <!-- ==================================================
+             2. POÉSIE — page isolée, aucun lien n'y mène
+        ================================================== -->
+
+        <a class="carte" href="https://lugiaubis.github.io/Table-basse/2111.html">
+            <span class="icone">✒️</span>
+            <span class="etiquette">Page isolée</span>
+            <h2>Poésie</h2>
+            <p class="resume">
+                « L’être narcissique, miroir d’un roi déchu » — un poème en vers,
+                sans aucun lien qui y mène depuis le reste du site.
+            </p>
+            <p class="adresse">lugiaubis.github.io/Table-basse/2111.html</p>
+        </a>
+
+
+        <!-- ==================================================
+             3. QUIZ PAYS & CAPITALES
+        ================================================== -->
+
+        <a class="carte" href="https://lugiaubis.github.io/quiz-pays-capitales/">
+            <span class="icone">🌍</span>
+            <span class="etiquette">Jeu</span>
+            <h2>Quiz Pays &amp; Capitales</h2>
+            <p class="resume">
+                Retrouver les 196 pays du monde et leurs capitales au clavier,
+                sur une carte interactive, avec chronomètre et score.
+            </p>
+            <p class="adresse">lugiaubis.github.io/quiz-pays-capitales</p>
+        </a>
+
+    </main>
+
+
+    <footer>
+        <p>
+            Code source sur
+            <a href="https://github.com/Lugiaubis">github.com/Lugiaubis</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
